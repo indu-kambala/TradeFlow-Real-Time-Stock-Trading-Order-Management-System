@@ -1,10 +1,10 @@
-# exchange-core
-[![Build Status](https://travis-ci.org/mzheravin/exchange-core.svg?branch=master)](https://travis-ci.org/mzheravin/exchange-core)
-[![Javadocs](https://www.javadoc.io/badge/exchange.core2/exchange-core.svg)](https://www.javadoc.io/doc/exchange.core2/exchange-core)
-[![Language grade: Java](https://img.shields.io/lgtm/grade/java/g/mzheravin/exchange-core.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/mzheravin/exchange-core/context:java)
+# TradeFlow
+[![Build Status](https://travis-ci.org/mzheravin/TradeFlow.svg?branch=master)](https://travis-ci.org/mzheravin/TradeFlow)
+[![Javadocs](https://www.javadoc.io/badge/exchange.core2/TradeFlow.svg)](https://www.javadoc.io/doc/exchange.core2/TradeFlow)
+[![Language grade: Java](https://img.shields.io/lgtm/grade/java/g/mzheravin/TradeFlow.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/mzheravin/TradeFlow/context:java)
 [![][license img]][license]
 
-Exchange-core is an **open source market exchange core** based on 
+TradeFlow is an **open source market exchange core** based on 
 [LMAX Disruptor](https://github.com/LMAX-Exchange/disruptor), 
 [Eclipse Collections](https://www.eclipse.org/collections/) (ex. Goldman Sachs GS Collections), 
 [Real Logic Agrona](https://github.com/real-logic/agrona),
@@ -12,7 +12,7 @@ Exchange-core is an **open source market exchange core** based on
 [LZ4 Java](https://github.com/lz4/lz4-java),
 and [Adaptive Radix Trees](https://db.in.tum.de/~leis/papers/ART.pdf).
 
-Exchange-core includes:
+TradeFlow includes:
 - orders matching engine
 - risk control and accounting module
 - disk journaling and snapshots module
@@ -78,12 +78,12 @@ Benchmark configuration:
 ```
 <dependency>
     <groupId>exchange.core2</groupId>
-    <artifactId>exchange-core</artifactId>
+    <artifactId>TradeFlow</artifactId>
     <version>0.5.3</version>
 </dependency>
 ```
 
-Alternatively, you can clone this repository and run the [example test](https://github.com/mzheravin/exchange-core/tree/master/src/test/java/exchange/core2/tests/examples/ITCoreExample.java).
+Alternatively, you can clone this repository and run the [example test](https://github.com/mzheravin/TradeFlow/tree/master/src/test/java/exchange/core2/tests/examples/ITCoreExample.java).
 
 ### Usage examples
 Create and start empty exchange core:
@@ -272,12 +272,3 @@ System.out.println("LTC fees collected: " + totalsReport.get().getFees().get(cur
 - more tests and benchmarks
 - NUMA-aware and CPU layout custom configuration
 
-### Contributing
-Exchange-core is an open-source project and contributions are welcome!
-
-### Support
-- [Discussion group in Telegram (t.me/exchangecoretalks)](https://t.me/exchangecoretalks)
-- [News channel in Telegram (t.me/exchangecore)](https://t.me/exchangecore)
-
-[license]:LICENSE.txt
-[license img]:https://img.shields.io/badge/License-Apache%202-blue.svg
